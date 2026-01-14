@@ -36,13 +36,30 @@ class _FallbackLLM:
             return type('R', (), {'content': 'Decide: Risk_Officer'})()
         return type('R', (), {'content': 'Decide: FINISH'})()
 
-# Try to import a Chat-like client (e.g., langchain_openai.ChatOpenAI)
-LLM = None
-try:
-    from langchain_openai import ChatOpenAI
-    # If available, use a local endpoint by default
-    LLM = ChatOpenAI(base_url="http://localhost:8000/v1", api_key="EMPTY", model="Qwen1.5-1.8B-Chat")
-except Exception:
+# Prefer a configurable local SLM endpoint; otherwise use a safe fallback
+import os
+SLM_URL = os.getenv('SLM_URL')
+
+class LocalSLMWrapper:
+    def __init__(self, url: str):
+        self.url = url
+    def invoke(self, messages):
+        try:
+            import httpx
+            payload = {"messages": [getattr(m, 'content', str(m)) for m in messages]}
+            r = httpx.post(self.url, json=payload, timeout=10)
+            try:
+                j = r.json()
+                content = j.get('content', r.text)
+            except Exception:
+                content = r.text
+            return type('R', (), {'content': content})()
+        except Exception as e:
+            return type('R', (), {'content': f'(local SLM error: {e})'})()
+
+if SLM_URL:
+    LLM = LocalSLMWrapper(SLM_URL)
+else:
     LLM = _FallbackLLM()
 
 from .rag import retrieve_financial_doc

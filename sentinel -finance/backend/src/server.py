@@ -1,34 +1,51 @@
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
-try:
-    from langchain_openai import ChatOpenAI
-except Exception:
-    ChatOpenAI = None
-
+# The system is intended to be fully offline by default. It supports an optional local SLM endpoint.
 try:
     from langchain_core.messages import HumanMessage, SystemMessage
 except Exception:
-    # Simple fallback message containers for tests without langchain-core
+    # Simple fallback message containers for environments without langchain-core
     class HumanMessage:
         def __init__(self, content):
             self.content = content
 
     class SystemMessage(HumanMessage):
         pass
+
 import time
-# Import config via relative import when used as package; otherwise fall back to env vars for tests
-try:
-    from .config import OPENAI_API_KEY
-except Exception:
-    from dotenv import load_dotenv
-    import os
-    load_dotenv()
-    OPENAI_API_KEY = os.getenv('OPENAI_API_KEY')
+from .config import SLM_URL, PROCESSED_DIR
 
 app = FastAPI(title="Sentinel Backend API")
-monolith_llm = None
-if OPENAI_API_KEY:
-    monolith_llm = ChatOpenAI(model="gpt-4", api_key=OPENAI_API_KEY)
+
+# Simple local SLM client (optional)
+class LocalSLM:
+    def __init__(self, url: str):
+        self.url = url
+
+    def invoke(self, messages):
+        try:
+            import httpx
+            payload = {"messages": [getattr(m, 'content', str(m)) for m in messages]}
+            r = httpx.post(self.url, json=payload, timeout=10)
+            try:
+                j = r.json()
+                content = j.get('content', r.text)
+            except Exception:
+                content = r.text
+            return type('R', (), {'content': content})()
+        except Exception as e:
+            return type('R', (), {'content': f'(local SLM error: {e})'})()
+
+# Mock fallback LLM used when no SLM is configured
+class _FallbackLLM:
+    def invoke(self, messages):
+        return type('R', (), {'content': '(mocked) Monolith baseline response: local SLM not configured.'})()
+
+# Choose LLM implementation: local SLM if SLM_URL is set, otherwise a mocked fallback
+monolith_llm = LocalSLM(SLM_URL) if SLM_URL else _FallbackLLM()
+
+# Mount processed dir to serve the mobile knowledge pack
+app.mount("/sync", StaticFiles(directory=PROCESSED_DIR), name="sync")
 
 class BenchmarkRequest(BaseModel):
     query: str
@@ -36,27 +53,19 @@ class BenchmarkRequest(BaseModel):
 @app.post("/research/monolith_baseline")
 async def get_monolith_metrics(request: BenchmarkRequest):
     start = time.time()
-    # If OpenAI key is missing we return a mocked response for CI/dev convenience
-    if monolith_llm is None:
-        # Simulate a latency and return a canned reply
-        latency = (time.time() - start) * 1000
-        return {
-            "answer": "(mocked) Monolith baseline response: OpenAI API key not configured.",
-            "latency_ms": latency,
-            "privacy_risk": "HIGH (Data left device)",
-            "cost_estimate": 0.03
-        }
 
+    # Run monolith inference via local SLM (or mocked fallback)
     msg = [SystemMessage(content="You are a financial expert."), HumanMessage(content=request.query)]
     response = monolith_llm.invoke(msg)
     latency = (time.time() - start) * 1000
 
     return {
-        "answer": response.content,
+        "answer": getattr(response, 'content', str(response)),
         "latency_ms": latency,
-        "privacy_risk": "HIGH (Data left device)",
-        "cost_estimate": 0.03
+        "privacy_risk": "LOW (Local SLM)." if SLM_URL else "LOW (Mocked).",
+        "cost_estimate": 0.0
     }
+
 
 @app.get("/research/download_knowledge")
 def download_knowledge():
