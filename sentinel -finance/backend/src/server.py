@@ -13,7 +13,16 @@ except Exception:
         pass
 
 import time
-from .config import SLM_URL, PROCESSED_DIR
+try:
+    from .config import SLM_URL, PROCESSED_DIR
+except Exception:
+    from dotenv import load_dotenv
+    import os
+    load_dotenv()
+    SLM_URL = os.getenv('SLM_URL')
+    PROCESSED_DIR = os.getenv('PROCESSED_DIR', './data/processed')
+
+from fastapi.staticfiles import StaticFiles
 
 app = FastAPI(title="Sentinel Backend API")
 
@@ -43,6 +52,10 @@ class _FallbackLLM:
 
 # Choose LLM implementation: local SLM if SLM_URL is set, otherwise a mocked fallback
 monolith_llm = LocalSLM(SLM_URL) if SLM_URL else _FallbackLLM()
+
+# Ensure processed dir exists (tests and CI may run before assets are created)
+import os
+os.makedirs(PROCESSED_DIR, exist_ok=True)
 
 # Mount processed dir to serve the mobile knowledge pack
 app.mount("/sync", StaticFiles(directory=PROCESSED_DIR), name="sync")
