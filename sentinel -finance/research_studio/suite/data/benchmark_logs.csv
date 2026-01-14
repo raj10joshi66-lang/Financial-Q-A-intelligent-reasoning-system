@@ -1,0 +1,4 @@
+Query Type,Sentinel Latency (s),Monolith Latency (Est),Trace Depth,Speedup Factor
+Fact Retrieval,0.0,2.5,3,8282.59
+Multi-Step Math,0.0,2.5,3,9055.06
+Cross-Doc Reasoning,0.0,2.5,3,8658.76

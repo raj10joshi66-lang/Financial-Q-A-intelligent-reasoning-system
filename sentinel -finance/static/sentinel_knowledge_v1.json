@@ -1,0 +1,987 @@
+{
+  "version": "1.0",
+  "timestamp": "2026-01-14T13:32:49.819706Z",
+  "total_tokens": 10094,
+  "documents": [
+    {
+      "id": "doc_00001",
+      "entity": "Wayne Enterprises",
+      "content": "Total Net Revenue for the fiscal year was $1327 million.\nCost of Goods Sold (COGS) stood at $1253 million, resulting in a Gross Profit of $74 million.\nThe company holds long-term debt obligations of $385 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Wayne Enterprises reported growth in product segment 1. Wayne Enterprises reported growth in product segment 4. Wayne Enterprises reported growth in product segment 5. Wayne Enterprises reported growth in product segment 6. Wayne Enterprises reported growth in product segment 4.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00002",
+      "entity": "CyberDyne Systems",
+      "content": "Total Net Revenue for the fiscal year was $1505 million.\nCost of Goods Sold (COGS) stood at $260 million, resulting in a Gross Profit of $1245 million.\nThe company holds long-term debt obligations of $365 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. CyberDyne Systems reported growth in product segment 7. CyberDyne Systems reported growth in product segment 5. CyberDyne Systems reported growth in product segment 1. CyberDyne Systems reported growth in product segment 3. CyberDyne Systems reported growth in product segment 6.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00003",
+      "entity": "CyberDyne Systems",
+      "content": "Total Net Revenue for the fiscal year was $1730 million.\nCost of Goods Sold (COGS) stood at $904 million, resulting in a Gross Profit of $826 million.\nThe company holds long-term debt obligations of $423 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. CyberDyne Systems reported growth in product segment 1. CyberDyne Systems reported growth in product segment 3. CyberDyne Systems reported growth in product segment 7. CyberDyne Systems reported growth in product segment 1. CyberDyne Systems reported growth in product segment 10.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00004",
+      "entity": "Acme Corp",
+      "content": "Total Net Revenue for the fiscal year was $1452 million.\nCost of Goods Sold (COGS) stood at $38 million, resulting in a Gross Profit of $1414 million.\nThe company holds long-term debt obligations of $577 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Acme Corp reported growth in product segment 9. Acme Corp reported growth in product segment 10. Acme Corp reported growth in product segment 1. Acme Corp reported growth in product segment 5. Acme Corp reported growth in product segment 3.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00005",
+      "entity": "Tyrell Corp",
+      "content": "Total Net Revenue for the fiscal year was $1774 million.\nCost of Goods Sold (COGS) stood at $1220 million, resulting in a Gross Profit of $554 million.\nThe company holds long-term debt obligations of $366 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Tyrell Corp reported growth in product segment 5. Tyrell Corp reported growth in product segment 2. Tyrell Corp reported growth in product segment 1. Tyrell Corp reported growth in product segment 1. Tyrell Corp reported growth in product segment 2.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00006",
+      "entity": "Wayne Enterprises",
+      "content": "Total Net Revenue for the fiscal year was $130 million.\nCost of Goods Sold (COGS) stood at $100 million, resulting in a Gross Profit of $30 million.\nThe company holds long-term debt obligations of $666 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Wayne Enterprises reported growth in product segment 3. Wayne Enterprises reported growth in product segment 5. Wayne Enterprises reported growth in product segment 2. Wayne Enterprises reported growth in product segment 9. Wayne Enterprises reported growth in product segment 1.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00007",
+      "entity": "Wayne Enterprises",
+      "content": "Total Net Revenue for the fiscal year was $621 million.\nCost of Goods Sold (COGS) stood at $282 million, resulting in a Gross Profit of $339 million.\nThe company holds long-term debt obligations of $264 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Wayne Enterprises reported growth in product segment 7. Wayne Enterprises reported growth in product segment 2. Wayne Enterprises reported growth in product segment 7. Wayne Enterprises reported growth in product segment 1. Wayne Enterprises reported growth in product segment 7.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00008",
+      "entity": "Wayne Enterprises",
+      "content": "Total Net Revenue for the fiscal year was $576 million.\nCost of Goods Sold (COGS) stood at $102 million, resulting in a Gross Profit of $474 million.\nThe company holds long-term debt obligations of $67 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Wayne Enterprises reported growth in product segment 5. Wayne Enterprises reported growth in product segment 9. Wayne Enterprises reported growth in product segment 6. Wayne Enterprises reported growth in product segment 9. Wayne Enterprises reported growth in product segment 5.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00009",
+      "entity": "Acme Corp",
+      "content": "Total Net Revenue for the fiscal year was $1727 million.\nCost of Goods Sold (COGS) stood at $1726 million, resulting in a Gross Profit of $1 million.\nThe company holds long-term debt obligations of $319 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Acme Corp reported growth in product segment 1. Acme Corp reported growth in product segment 2. Acme Corp reported growth in product segment 4. Acme Corp reported growth in product segment 2. Acme Corp reported growth in product segment 8.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00010",
+      "entity": "Acme Corp",
+      "content": "Total Net Revenue for the fiscal year was $618 million.\nCost of Goods Sold (COGS) stood at $545 million, resulting in a Gross Profit of $73 million.\nThe company holds long-term debt obligations of $28 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Acme Corp reported growth in product segment 7. Acme Corp reported growth in product segment 4. Acme Corp reported growth in product segment 6. Acme Corp reported growth in product segment 7. Acme Corp reported growth in product segment 1.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00011",
+      "entity": "Techno-Core Inc.",
+      "content": "Total Net Revenue for the fiscal year was $959 million.\nCost of Goods Sold (COGS) stood at $804 million, resulting in a Gross Profit of $155 million.\nThe company holds long-term debt obligations of $374 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Techno-Core Inc. reported growth in product segment 1. Techno-Core Inc. reported growth in product segment 6. Techno-Core Inc. reported growth in product segment 10. Techno-Core Inc. reported growth in product segment 4. Techno-Core Inc. reported growth in product segment 5.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00012",
+      "entity": "Tyrell Corp",
+      "content": "Total Net Revenue for the fiscal year was $1400 million.\nCost of Goods Sold (COGS) stood at $1118 million, resulting in a Gross Profit of $282 million.\nThe company holds long-term debt obligations of $751 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Tyrell Corp reported growth in product segment 9. Tyrell Corp reported growth in product segment 10. Tyrell Corp reported growth in product segment 9. Tyrell Corp reported growth in product segment 4. Tyrell Corp reported growth in product segment 9.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00013",
+      "entity": "CyberDyne Systems",
+      "content": "Total Net Revenue for the fiscal year was $1862 million.\nCost of Goods Sold (COGS) stood at $1630 million, resulting in a Gross Profit of $232 million.\nThe company holds long-term debt obligations of $489 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. CyberDyne Systems reported growth in product segment 8. CyberDyne Systems reported growth in product segment 2. CyberDyne Systems reported growth in product segment 3. CyberDyne Systems reported growth in product segment 6. CyberDyne Systems reported growth in product segment 6.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00014",
+      "entity": "CyberDyne Systems",
+      "content": "Total Net Revenue for the fiscal year was $1180 million.\nCost of Goods Sold (COGS) stood at $368 million, resulting in a Gross Profit of $812 million.\nThe company holds long-term debt obligations of $863 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. CyberDyne Systems reported growth in product segment 6. CyberDyne Systems reported growth in product segment 7. CyberDyne Systems reported growth in product segment 6. CyberDyne Systems reported growth in product segment 10. CyberDyne Systems reported growth in product segment 3.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00015",
+      "entity": "Techno-Core Inc.",
+      "content": "Total Net Revenue for the fiscal year was $1046 million.\nCost of Goods Sold (COGS) stood at $51 million, resulting in a Gross Profit of $995 million.\nThe company holds long-term debt obligations of $431 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Techno-Core Inc. reported growth in product segment 6. Techno-Core Inc. reported growth in product segment 6. Techno-Core Inc. reported growth in product segment 6. Techno-Core Inc. reported growth in product segment 5. Techno-Core Inc. reported growth in product segment 4.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00016",
+      "entity": "Acme Corp",
+      "content": "Total Net Revenue for the fiscal year was $724 million.\nCost of Goods Sold (COGS) stood at $429 million, resulting in a Gross Profit of $295 million.\nThe company holds long-term debt obligations of $554 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Acme Corp reported growth in product segment 9. Acme Corp reported growth in product segment 4. Acme Corp reported growth in product segment 9. Acme Corp reported growth in product segment 4. Acme Corp reported growth in product segment 6.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00017",
+      "entity": "Techno-Core Inc.",
+      "content": "Total Net Revenue for the fiscal year was $1285 million.\nCost of Goods Sold (COGS) stood at $866 million, resulting in a Gross Profit of $419 million.\nThe company holds long-term debt obligations of $831 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Techno-Core Inc. reported growth in product segment 3. Techno-Core Inc. reported growth in product segment 5. Techno-Core Inc. reported growth in product segment 10. Techno-Core Inc. reported growth in product segment 8. Techno-Core Inc. reported growth in product segment 10.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00018",
+      "entity": "Techno-Core Inc.",
+      "content": "Total Net Revenue for the fiscal year was $1801 million.\nCost of Goods Sold (COGS) stood at $338 million, resulting in a Gross Profit of $1463 million.\nThe company holds long-term debt obligations of $684 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Techno-Core Inc. reported growth in product segment 1. Techno-Core Inc. reported growth in product segment 4. Techno-Core Inc. reported growth in product segment 8. Techno-Core Inc. reported growth in product segment 7. Techno-Core Inc. reported growth in product segment 2.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00019",
+      "entity": "CyberDyne Systems",
+      "content": "Total Net Revenue for the fiscal year was $980 million.\nCost of Goods Sold (COGS) stood at $513 million, resulting in a Gross Profit of $467 million.\nThe company holds long-term debt obligations of $253 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. CyberDyne Systems reported growth in product segment 1. CyberDyne Systems reported growth in product segment 3. CyberDyne Systems reported growth in product segment 5. CyberDyne Systems reported growth in product segment 6. CyberDyne Systems reported growth in product segment 8.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00020",
+      "entity": "Acme Corp",
+      "content": "Total Net Revenue for the fiscal year was $455 million.\nCost of Goods Sold (COGS) stood at $24 million, resulting in a Gross Profit of $431 million.\nThe company holds long-term debt obligations of $876 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Acme Corp reported growth in product segment 10. Acme Corp reported growth in product segment 6. Acme Corp reported growth in product segment 4. Acme Corp reported growth in product segment 7. Acme Corp reported growth in product segment 6.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00021",
+      "entity": "Tyrell Corp",
+      "content": "Total Net Revenue for the fiscal year was $167 million.\nCost of Goods Sold (COGS) stood at $13 million, resulting in a Gross Profit of $154 million.\nThe company holds long-term debt obligations of $577 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Tyrell Corp reported growth in product segment 9. Tyrell Corp reported growth in product segment 1. Tyrell Corp reported growth in product segment 3. Tyrell Corp reported growth in product segment 6. Tyrell Corp reported growth in product segment 9.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00022",
+      "entity": "CyberDyne Systems",
+      "content": "Total Net Revenue for the fiscal year was $735 million.\nCost of Goods Sold (COGS) stood at $642 million, resulting in a Gross Profit of $93 million.\nThe company holds long-term debt obligations of $158 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. CyberDyne Systems reported growth in product segment 7. CyberDyne Systems reported growth in product segment 10. CyberDyne Systems reported growth in product segment 6. CyberDyne Systems reported growth in product segment 3. CyberDyne Systems reported growth in product segment 4.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00023",
+      "entity": "Tyrell Corp",
+      "content": "Total Net Revenue for the fiscal year was $1037 million.\nCost of Goods Sold (COGS) stood at $844 million, resulting in a Gross Profit of $193 million.\nThe company holds long-term debt obligations of $33 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Tyrell Corp reported growth in product segment 8. Tyrell Corp reported growth in product segment 5. Tyrell Corp reported growth in product segment 5. Tyrell Corp reported growth in product segment 9. Tyrell Corp reported growth in product segment 2.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00024",
+      "entity": "Techno-Core Inc.",
+      "content": "Total Net Revenue for the fiscal year was $51 million.\nCost of Goods Sold (COGS) stood at $16 million, resulting in a Gross Profit of $35 million.\nThe company holds long-term debt obligations of $364 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Techno-Core Inc. reported growth in product segment 3. Techno-Core Inc. reported growth in product segment 9. Techno-Core Inc. reported growth in product segment 9. Techno-Core Inc. reported growth in product segment 8. Techno-Core Inc. reported growth in product segment 2.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00025",
+      "entity": "Techno-Core Inc.",
+      "content": "Total Net Revenue for the fiscal year was $280 million.\nCost of Goods Sold (COGS) stood at $99 million, resulting in a Gross Profit of $181 million.\nThe company holds long-term debt obligations of $154 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Techno-Core Inc. reported growth in product segment 2. Techno-Core Inc. reported growth in product segment 8. Techno-Core Inc. reported growth in product segment 1. Techno-Core Inc. reported growth in product segment 1. Techno-Core Inc. reported growth in product segment 7.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00026",
+      "entity": "Acme Corp",
+      "content": "Total Net Revenue for the fiscal year was $1977 million.\nCost of Goods Sold (COGS) stood at $947 million, resulting in a Gross Profit of $1030 million.\nThe company holds long-term debt obligations of $452 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Acme Corp reported growth in product segment 10. Acme Corp reported growth in product segment 3. Acme Corp reported growth in product segment 2. Acme Corp reported growth in product segment 10. Acme Corp reported growth in product segment 5.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00027",
+      "entity": "Wayne Enterprises",
+      "content": "Total Net Revenue for the fiscal year was $1405 million.\nCost of Goods Sold (COGS) stood at $918 million, resulting in a Gross Profit of $487 million.\nThe company holds long-term debt obligations of $309 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Wayne Enterprises reported growth in product segment 6. Wayne Enterprises reported growth in product segment 9. Wayne Enterprises reported growth in product segment 2. Wayne Enterprises reported growth in product segment 6. Wayne Enterprises reported growth in product segment 10.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00028",
+      "entity": "Techno-Core Inc.",
+      "content": "Total Net Revenue for the fiscal year was $1174 million.\nCost of Goods Sold (COGS) stood at $170 million, resulting in a Gross Profit of $1004 million.\nThe company holds long-term debt obligations of $845 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Techno-Core Inc. reported growth in product segment 4. Techno-Core Inc. reported growth in product segment 2. Techno-Core Inc. reported growth in product segment 1. Techno-Core Inc. reported growth in product segment 7. Techno-Core Inc. reported growth in product segment 10.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00029",
+      "entity": "Acme Corp",
+      "content": "Total Net Revenue for the fiscal year was $1123 million.\nCost of Goods Sold (COGS) stood at $525 million, resulting in a Gross Profit of $598 million.\nThe company holds long-term debt obligations of $179 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Acme Corp reported growth in product segment 9. Acme Corp reported growth in product segment 8. Acme Corp reported growth in product segment 8. Acme Corp reported growth in product segment 4. Acme Corp reported growth in product segment 8.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00030",
+      "entity": "Wayne Enterprises",
+      "content": "Total Net Revenue for the fiscal year was $884 million.\nCost of Goods Sold (COGS) stood at $749 million, resulting in a Gross Profit of $135 million.\nThe company holds long-term debt obligations of $543 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Wayne Enterprises reported growth in product segment 10. Wayne Enterprises reported growth in product segment 2. Wayne Enterprises reported growth in product segment 3. Wayne Enterprises reported growth in product segment 4. Wayne Enterprises reported growth in product segment 9.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00031",
+      "entity": "Tyrell Corp",
+      "content": "Total Net Revenue for the fiscal year was $119 million.\nCost of Goods Sold (COGS) stood at $64 million, resulting in a Gross Profit of $55 million.\nThe company holds long-term debt obligations of $933 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Tyrell Corp reported growth in product segment 10. Tyrell Corp reported growth in product segment 9. Tyrell Corp reported growth in product segment 10. Tyrell Corp reported growth in product segment 4. Tyrell Corp reported growth in product segment 3.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00032",
+      "entity": "CyberDyne Systems",
+      "content": "Total Net Revenue for the fiscal year was $1357 million.\nCost of Goods Sold (COGS) stood at $693 million, resulting in a Gross Profit of $664 million.\nThe company holds long-term debt obligations of $948 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. CyberDyne Systems reported growth in product segment 1. CyberDyne Systems reported growth in product segment 9. CyberDyne Systems reported growth in product segment 1. CyberDyne Systems reported growth in product segment 5. CyberDyne Systems reported growth in product segment 4.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00033",
+      "entity": "Tyrell Corp",
+      "content": "Total Net Revenue for the fiscal year was $1828 million.\nCost of Goods Sold (COGS) stood at $124 million, resulting in a Gross Profit of $1704 million.\nThe company holds long-term debt obligations of $222 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Tyrell Corp reported growth in product segment 10. Tyrell Corp reported growth in product segment 10. Tyrell Corp reported growth in product segment 9. Tyrell Corp reported growth in product segment 1. Tyrell Corp reported growth in product segment 1.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00034",
+      "entity": "Acme Corp",
+      "content": "Total Net Revenue for the fiscal year was $1022 million.\nCost of Goods Sold (COGS) stood at $802 million, resulting in a Gross Profit of $220 million.\nThe company holds long-term debt obligations of $793 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Acme Corp reported growth in product segment 7. Acme Corp reported growth in product segment 8. Acme Corp reported growth in product segment 7. Acme Corp reported growth in product segment 7. Acme Corp reported growth in product segment 8.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00035",
+      "entity": "Techno-Core Inc.",
+      "content": "Total Net Revenue for the fiscal year was $1481 million.\nCost of Goods Sold (COGS) stood at $1221 million, resulting in a Gross Profit of $260 million.\nThe company holds long-term debt obligations of $813 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Techno-Core Inc. reported growth in product segment 2. Techno-Core Inc. reported growth in product segment 4. Techno-Core Inc. reported growth in product segment 7. Techno-Core Inc. reported growth in product segment 10. Techno-Core Inc. reported growth in product segment 7.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00036",
+      "entity": "Acme Corp",
+      "content": "Total Net Revenue for the fiscal year was $1389 million.\nCost of Goods Sold (COGS) stood at $995 million, resulting in a Gross Profit of $394 million.\nThe company holds long-term debt obligations of $810 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Acme Corp reported growth in product segment 9. Acme Corp reported growth in product segment 6. Acme Corp reported growth in product segment 4. Acme Corp reported growth in product segment 8. Acme Corp reported growth in product segment 1.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00037",
+      "entity": "Techno-Core Inc.",
+      "content": "Total Net Revenue for the fiscal year was $604 million.\nCost of Goods Sold (COGS) stood at $475 million, resulting in a Gross Profit of $129 million.\nThe company holds long-term debt obligations of $742 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Techno-Core Inc. reported growth in product segment 3. Techno-Core Inc. reported growth in product segment 9. Techno-Core Inc. reported growth in product segment 1. Techno-Core Inc. reported growth in product segment 9. Techno-Core Inc. reported growth in product segment 2.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00038",
+      "entity": "Wayne Enterprises",
+      "content": "Total Net Revenue for the fiscal year was $1559 million.\nCost of Goods Sold (COGS) stood at $233 million, resulting in a Gross Profit of $1326 million.\nThe company holds long-term debt obligations of $185 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Wayne Enterprises reported growth in product segment 6. Wayne Enterprises reported growth in product segment 6. Wayne Enterprises reported growth in product segment 6. Wayne Enterprises reported growth in product segment 9. Wayne Enterprises reported growth in product segment 8.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00039",
+      "entity": "Tyrell Corp",
+      "content": "Total Net Revenue for the fiscal year was $1087 million.\nCost of Goods Sold (COGS) stood at $915 million, resulting in a Gross Profit of $172 million.\nThe company holds long-term debt obligations of $749 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Tyrell Corp reported growth in product segment 7. Tyrell Corp reported growth in product segment 4. Tyrell Corp reported growth in product segment 8. Tyrell Corp reported growth in product segment 4. Tyrell Corp reported growth in product segment 3.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00040",
+      "entity": "Acme Corp",
+      "content": "Total Net Revenue for the fiscal year was $938 million.\nCost of Goods Sold (COGS) stood at $460 million, resulting in a Gross Profit of $478 million.\nThe company holds long-term debt obligations of $623 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Acme Corp reported growth in product segment 9. Acme Corp reported growth in product segment 10. Acme Corp reported growth in product segment 5. Acme Corp reported growth in product segment 3. Acme Corp reported growth in product segment 5.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00041",
+      "entity": "Techno-Core Inc.",
+      "content": "Total Net Revenue for the fiscal year was $917 million.\nCost of Goods Sold (COGS) stood at $913 million, resulting in a Gross Profit of $4 million.\nThe company holds long-term debt obligations of $759 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Techno-Core Inc. reported growth in product segment 2. Techno-Core Inc. reported growth in product segment 10. Techno-Core Inc. reported growth in product segment 8. Techno-Core Inc. reported growth in product segment 7. Techno-Core Inc. reported growth in product segment 5.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00042",
+      "entity": "Wayne Enterprises",
+      "content": "Total Net Revenue for the fiscal year was $1129 million.\nCost of Goods Sold (COGS) stood at $354 million, resulting in a Gross Profit of $775 million.\nThe company holds long-term debt obligations of $255 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Wayne Enterprises reported growth in product segment 3. Wayne Enterprises reported growth in product segment 7. Wayne Enterprises reported growth in product segment 10. Wayne Enterprises reported growth in product segment 10. Wayne Enterprises reported growth in product segment 8.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00043",
+      "entity": "Wayne Enterprises",
+      "content": "Total Net Revenue for the fiscal year was $1200 million.\nCost of Goods Sold (COGS) stood at $663 million, resulting in a Gross Profit of $537 million.\nThe company holds long-term debt obligations of $924 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Wayne Enterprises reported growth in product segment 1. Wayne Enterprises reported growth in product segment 10. Wayne Enterprises reported growth in product segment 9. Wayne Enterprises reported growth in product segment 6. Wayne Enterprises reported growth in product segment 2.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00044",
+      "entity": "Wayne Enterprises",
+      "content": "Total Net Revenue for the fiscal year was $180 million.\nCost of Goods Sold (COGS) stood at $88 million, resulting in a Gross Profit of $92 million.\nThe company holds long-term debt obligations of $460 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Wayne Enterprises reported growth in product segment 10. Wayne Enterprises reported growth in product segment 1. Wayne Enterprises reported growth in product segment 6. Wayne Enterprises reported growth in product segment 2. Wayne Enterprises reported growth in product segment 6.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00045",
+      "entity": "Tyrell Corp",
+      "content": "Total Net Revenue for the fiscal year was $279 million.\nCost of Goods Sold (COGS) stood at $260 million, resulting in a Gross Profit of $19 million.\nThe company holds long-term debt obligations of $173 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Tyrell Corp reported growth in product segment 3. Tyrell Corp reported growth in product segment 3. Tyrell Corp reported growth in product segment 6. Tyrell Corp reported growth in product segment 10. Tyrell Corp reported growth in product segment 5.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00046",
+      "entity": "Acme Corp",
+      "content": "Total Net Revenue for the fiscal year was $309 million.\nCost of Goods Sold (COGS) stood at $73 million, resulting in a Gross Profit of $236 million.\nThe company holds long-term debt obligations of $469 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Acme Corp reported growth in product segment 5. Acme Corp reported growth in product segment 8. Acme Corp reported growth in product segment 10. Acme Corp reported growth in product segment 8. Acme Corp reported growth in product segment 9.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00047",
+      "entity": "Tyrell Corp",
+      "content": "Total Net Revenue for the fiscal year was $1858 million.\nCost of Goods Sold (COGS) stood at $262 million, resulting in a Gross Profit of $1596 million.\nThe company holds long-term debt obligations of $45 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Tyrell Corp reported growth in product segment 5. Tyrell Corp reported growth in product segment 10. Tyrell Corp reported growth in product segment 8. Tyrell Corp reported growth in product segment 3. Tyrell Corp reported growth in product segment 2.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00048",
+      "entity": "Techno-Core Inc.",
+      "content": "Total Net Revenue for the fiscal year was $1725 million.\nCost of Goods Sold (COGS) stood at $1660 million, resulting in a Gross Profit of $65 million.\nThe company holds long-term debt obligations of $693 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Techno-Core Inc. reported growth in product segment 6. Techno-Core Inc. reported growth in product segment 5. Techno-Core Inc. reported growth in product segment 4. Techno-Core Inc. reported growth in product segment 9. Techno-Core Inc. reported growth in product segment 3.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00049",
+      "entity": "Wayne Enterprises",
+      "content": "Total Net Revenue for the fiscal year was $304 million.\nCost of Goods Sold (COGS) stood at $143 million, resulting in a Gross Profit of $161 million.\nThe company holds long-term debt obligations of $593 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Wayne Enterprises reported growth in product segment 1. Wayne Enterprises reported growth in product segment 1. Wayne Enterprises reported growth in product segment 9. Wayne Enterprises reported growth in product segment 8. Wayne Enterprises reported growth in product segment 1.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00050",
+      "entity": "CyberDyne Systems",
+      "content": "Total Net Revenue for the fiscal year was $758 million.\nCost of Goods Sold (COGS) stood at $292 million, resulting in a Gross Profit of $466 million.\nThe company holds long-term debt obligations of $253 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. CyberDyne Systems reported growth in product segment 5. CyberDyne Systems reported growth in product segment 9. CyberDyne Systems reported growth in product segment 10. CyberDyne Systems reported growth in product segment 4. CyberDyne Systems reported growth in product segment 5.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00051",
+      "entity": "Techno-Core Inc.",
+      "content": "Total Net Revenue for the fiscal year was $717 million.\nCost of Goods Sold (COGS) stood at $356 million, resulting in a Gross Profit of $361 million.\nThe company holds long-term debt obligations of $739 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Techno-Core Inc. reported growth in product segment 6. Techno-Core Inc. reported growth in product segment 9. Techno-Core Inc. reported growth in product segment 8. Techno-Core Inc. reported growth in product segment 2. Techno-Core Inc. reported growth in product segment 3.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00052",
+      "entity": "Tyrell Corp",
+      "content": "Total Net Revenue for the fiscal year was $1223 million.\nCost of Goods Sold (COGS) stood at $1093 million, resulting in a Gross Profit of $130 million.\nThe company holds long-term debt obligations of $72 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Tyrell Corp reported growth in product segment 9. Tyrell Corp reported growth in product segment 8. Tyrell Corp reported growth in product segment 5. Tyrell Corp reported growth in product segment 5. Tyrell Corp reported growth in product segment 10.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00053",
+      "entity": "Acme Corp",
+      "content": "Total Net Revenue for the fiscal year was $597 million.\nCost of Goods Sold (COGS) stood at $287 million, resulting in a Gross Profit of $310 million.\nThe company holds long-term debt obligations of $434 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Acme Corp reported growth in product segment 9. Acme Corp reported growth in product segment 4. Acme Corp reported growth in product segment 3. Acme Corp reported growth in product segment 9. Acme Corp reported growth in product segment 10.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00054",
+      "entity": "CyberDyne Systems",
+      "content": "Total Net Revenue for the fiscal year was $1237 million.\nCost of Goods Sold (COGS) stood at $21 million, resulting in a Gross Profit of $1216 million.\nThe company holds long-term debt obligations of $14 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. CyberDyne Systems reported growth in product segment 5. CyberDyne Systems reported growth in product segment 7. CyberDyne Systems reported growth in product segment 6. CyberDyne Systems reported growth in product segment 10. CyberDyne Systems reported growth in product segment 10.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00055",
+      "entity": "Acme Corp",
+      "content": "Total Net Revenue for the fiscal year was $789 million.\nCost of Goods Sold (COGS) stood at $150 million, resulting in a Gross Profit of $639 million.\nThe company holds long-term debt obligations of $154 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Acme Corp reported growth in product segment 6. Acme Corp reported growth in product segment 8. Acme Corp reported growth in product segment 6. Acme Corp reported growth in product segment 10. Acme Corp reported growth in product segment 3.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00056",
+      "entity": "Tyrell Corp",
+      "content": "Total Net Revenue for the fiscal year was $1486 million.\nCost of Goods Sold (COGS) stood at $589 million, resulting in a Gross Profit of $897 million.\nThe company holds long-term debt obligations of $925 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Tyrell Corp reported growth in product segment 4. Tyrell Corp reported growth in product segment 1. Tyrell Corp reported growth in product segment 4. Tyrell Corp reported growth in product segment 6. Tyrell Corp reported growth in product segment 4.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00057",
+      "entity": "Techno-Core Inc.",
+      "content": "Total Net Revenue for the fiscal year was $491 million.\nCost of Goods Sold (COGS) stood at $463 million, resulting in a Gross Profit of $28 million.\nThe company holds long-term debt obligations of $688 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Techno-Core Inc. reported growth in product segment 9. Techno-Core Inc. reported growth in product segment 2. Techno-Core Inc. reported growth in product segment 6. Techno-Core Inc. reported growth in product segment 6. Techno-Core Inc. reported growth in product segment 1.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00058",
+      "entity": "Wayne Enterprises",
+      "content": "Total Net Revenue for the fiscal year was $407 million.\nCost of Goods Sold (COGS) stood at $338 million, resulting in a Gross Profit of $69 million.\nThe company holds long-term debt obligations of $93 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Wayne Enterprises reported growth in product segment 7. Wayne Enterprises reported growth in product segment 4. Wayne Enterprises reported growth in product segment 5. Wayne Enterprises reported growth in product segment 2. Wayne Enterprises reported growth in product segment 10.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00059",
+      "entity": "Tyrell Corp",
+      "content": "Total Net Revenue for the fiscal year was $372 million.\nCost of Goods Sold (COGS) stood at $110 million, resulting in a Gross Profit of $262 million.\nThe company holds long-term debt obligations of $902 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Tyrell Corp reported growth in product segment 6. Tyrell Corp reported growth in product segment 9. Tyrell Corp reported growth in product segment 9. Tyrell Corp reported growth in product segment 9. Tyrell Corp reported growth in product segment 9.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00060",
+      "entity": "Tyrell Corp",
+      "content": "Total Net Revenue for the fiscal year was $992 million.\nCost of Goods Sold (COGS) stood at $184 million, resulting in a Gross Profit of $808 million.\nThe company holds long-term debt obligations of $426 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Tyrell Corp reported growth in product segment 5. Tyrell Corp reported growth in product segment 2. Tyrell Corp reported growth in product segment 1. Tyrell Corp reported growth in product segment 2. Tyrell Corp reported growth in product segment 9.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00061",
+      "entity": "Acme Corp",
+      "content": "Total Net Revenue for the fiscal year was $1168 million.\nCost of Goods Sold (COGS) stood at $737 million, resulting in a Gross Profit of $431 million.\nThe company holds long-term debt obligations of $250 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Acme Corp reported growth in product segment 5. Acme Corp reported growth in product segment 7. Acme Corp reported growth in product segment 2. Acme Corp reported growth in product segment 6. Acme Corp reported growth in product segment 1.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00062",
+      "entity": "CyberDyne Systems",
+      "content": "Total Net Revenue for the fiscal year was $1969 million.\nCost of Goods Sold (COGS) stood at $941 million, resulting in a Gross Profit of $1028 million.\nThe company holds long-term debt obligations of $544 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. CyberDyne Systems reported growth in product segment 4. CyberDyne Systems reported growth in product segment 8. CyberDyne Systems reported growth in product segment 4. CyberDyne Systems reported growth in product segment 8. CyberDyne Systems reported growth in product segment 9.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00063",
+      "entity": "Tyrell Corp",
+      "content": "Total Net Revenue for the fiscal year was $156 million.\nCost of Goods Sold (COGS) stood at $15 million, resulting in a Gross Profit of $141 million.\nThe company holds long-term debt obligations of $668 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Tyrell Corp reported growth in product segment 2. Tyrell Corp reported growth in product segment 2. Tyrell Corp reported growth in product segment 2. Tyrell Corp reported growth in product segment 5. Tyrell Corp reported growth in product segment 3.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00064",
+      "entity": "Acme Corp",
+      "content": "Total Net Revenue for the fiscal year was $82 million.\nCost of Goods Sold (COGS) stood at $81 million, resulting in a Gross Profit of $1 million.\nThe company holds long-term debt obligations of $980 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Acme Corp reported growth in product segment 6. Acme Corp reported growth in product segment 7. Acme Corp reported growth in product segment 5. Acme Corp reported growth in product segment 9. Acme Corp reported growth in product segment 1.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00065",
+      "entity": "CyberDyne Systems",
+      "content": "Total Net Revenue for the fiscal year was $1235 million.\nCost of Goods Sold (COGS) stood at $736 million, resulting in a Gross Profit of $499 million.\nThe company holds long-term debt obligations of $473 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. CyberDyne Systems reported growth in product segment 3. CyberDyne Systems reported growth in product segment 7. CyberDyne Systems reported growth in product segment 8. CyberDyne Systems reported growth in product segment 8. CyberDyne Systems reported growth in product segment 4.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00066",
+      "entity": "Techno-Core Inc.",
+      "content": "Total Net Revenue for the fiscal year was $81 million.\nCost of Goods Sold (COGS) stood at $11 million, resulting in a Gross Profit of $70 million.\nThe company holds long-term debt obligations of $699 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Techno-Core Inc. reported growth in product segment 2. Techno-Core Inc. reported growth in product segment 8. Techno-Core Inc. reported growth in product segment 9. Techno-Core Inc. reported growth in product segment 1. Techno-Core Inc. reported growth in product segment 4.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00067",
+      "entity": "Techno-Core Inc.",
+      "content": "Total Net Revenue for the fiscal year was $488 million.\nCost of Goods Sold (COGS) stood at $397 million, resulting in a Gross Profit of $91 million.\nThe company holds long-term debt obligations of $11 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Techno-Core Inc. reported growth in product segment 5. Techno-Core Inc. reported growth in product segment 9. Techno-Core Inc. reported growth in product segment 9. Techno-Core Inc. reported growth in product segment 7. Techno-Core Inc. reported growth in product segment 8.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00068",
+      "entity": "Acme Corp",
+      "content": "Total Net Revenue for the fiscal year was $1356 million.\nCost of Goods Sold (COGS) stood at $327 million, resulting in a Gross Profit of $1029 million.\nThe company holds long-term debt obligations of $523 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Acme Corp reported growth in product segment 3. Acme Corp reported growth in product segment 3. Acme Corp reported growth in product segment 9. Acme Corp reported growth in product segment 3. Acme Corp reported growth in product segment 10.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00069",
+      "entity": "Techno-Core Inc.",
+      "content": "Total Net Revenue for the fiscal year was $400 million.\nCost of Goods Sold (COGS) stood at $385 million, resulting in a Gross Profit of $15 million.\nThe company holds long-term debt obligations of $331 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Techno-Core Inc. reported growth in product segment 10. Techno-Core Inc. reported growth in product segment 1. Techno-Core Inc. reported growth in product segment 7. Techno-Core Inc. reported growth in product segment 3. Techno-Core Inc. reported growth in product segment 6.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00070",
+      "entity": "Wayne Enterprises",
+      "content": "Total Net Revenue for the fiscal year was $1398 million.\nCost of Goods Sold (COGS) stood at $688 million, resulting in a Gross Profit of $710 million.\nThe company holds long-term debt obligations of $489 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Wayne Enterprises reported growth in product segment 2. Wayne Enterprises reported growth in product segment 5. Wayne Enterprises reported growth in product segment 4. Wayne Enterprises reported growth in product segment 9. Wayne Enterprises reported growth in product segment 9.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00071",
+      "entity": "CyberDyne Systems",
+      "content": "Total Net Revenue for the fiscal year was $1578 million.\nCost of Goods Sold (COGS) stood at $1486 million, resulting in a Gross Profit of $92 million.\nThe company holds long-term debt obligations of $276 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. CyberDyne Systems reported growth in product segment 7. CyberDyne Systems reported growth in product segment 4. CyberDyne Systems reported growth in product segment 7. CyberDyne Systems reported growth in product segment 8. CyberDyne Systems reported growth in product segment 9.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00072",
+      "entity": "Tyrell Corp",
+      "content": "Total Net Revenue for the fiscal year was $1661 million.\nCost of Goods Sold (COGS) stood at $1605 million, resulting in a Gross Profit of $56 million.\nThe company holds long-term debt obligations of $434 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Tyrell Corp reported growth in product segment 1. Tyrell Corp reported growth in product segment 8. Tyrell Corp reported growth in product segment 2. Tyrell Corp reported growth in product segment 4. Tyrell Corp reported growth in product segment 2.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00073",
+      "entity": "Techno-Core Inc.",
+      "content": "Total Net Revenue for the fiscal year was $420 million.\nCost of Goods Sold (COGS) stood at $389 million, resulting in a Gross Profit of $31 million.\nThe company holds long-term debt obligations of $819 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Techno-Core Inc. reported growth in product segment 4. Techno-Core Inc. reported growth in product segment 2. Techno-Core Inc. reported growth in product segment 7. Techno-Core Inc. reported growth in product segment 9. Techno-Core Inc. reported growth in product segment 4.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00074",
+      "entity": "Tyrell Corp",
+      "content": "Total Net Revenue for the fiscal year was $1025 million.\nCost of Goods Sold (COGS) stood at $879 million, resulting in a Gross Profit of $146 million.\nThe company holds long-term debt obligations of $202 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Tyrell Corp reported growth in product segment 5. Tyrell Corp reported growth in product segment 5. Tyrell Corp reported growth in product segment 2. Tyrell Corp reported growth in product segment 6. Tyrell Corp reported growth in product segment 3.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00075",
+      "entity": "Acme Corp",
+      "content": "Total Net Revenue for the fiscal year was $689 million.\nCost of Goods Sold (COGS) stood at $545 million, resulting in a Gross Profit of $144 million.\nThe company holds long-term debt obligations of $204 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Acme Corp reported growth in product segment 1. Acme Corp reported growth in product segment 3. Acme Corp reported growth in product segment 3. Acme Corp reported growth in product segment 2. Acme Corp reported growth in product segment 7.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00076",
+      "entity": "Tyrell Corp",
+      "content": "Total Net Revenue for the fiscal year was $417 million.\nCost of Goods Sold (COGS) stood at $336 million, resulting in a Gross Profit of $81 million.\nThe company holds long-term debt obligations of $468 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Tyrell Corp reported growth in product segment 3. Tyrell Corp reported growth in product segment 4. Tyrell Corp reported growth in product segment 2. Tyrell Corp reported growth in product segment 4. Tyrell Corp reported growth in product segment 10.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00077",
+      "entity": "Wayne Enterprises",
+      "content": "Total Net Revenue for the fiscal year was $1979 million.\nCost of Goods Sold (COGS) stood at $1353 million, resulting in a Gross Profit of $626 million.\nThe company holds long-term debt obligations of $884 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Wayne Enterprises reported growth in product segment 2. Wayne Enterprises reported growth in product segment 9. Wayne Enterprises reported growth in product segment 4. Wayne Enterprises reported growth in product segment 5. Wayne Enterprises reported growth in product segment 1.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00078",
+      "entity": "Acme Corp",
+      "content": "Total Net Revenue for the fiscal year was $869 million.\nCost of Goods Sold (COGS) stood at $18 million, resulting in a Gross Profit of $851 million.\nThe company holds long-term debt obligations of $19 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Acme Corp reported growth in product segment 10. Acme Corp reported growth in product segment 8. Acme Corp reported growth in product segment 10. Acme Corp reported growth in product segment 3. Acme Corp reported growth in product segment 7.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00079",
+      "entity": "Tyrell Corp",
+      "content": "Total Net Revenue for the fiscal year was $1139 million.\nCost of Goods Sold (COGS) stood at $532 million, resulting in a Gross Profit of $607 million.\nThe company holds long-term debt obligations of $552 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Tyrell Corp reported growth in product segment 8. Tyrell Corp reported growth in product segment 7. Tyrell Corp reported growth in product segment 4. Tyrell Corp reported growth in product segment 9. Tyrell Corp reported growth in product segment 9.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00080",
+      "entity": "CyberDyne Systems",
+      "content": "Total Net Revenue for the fiscal year was $1859 million.\nCost of Goods Sold (COGS) stood at $899 million, resulting in a Gross Profit of $960 million.\nThe company holds long-term debt obligations of $988 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. CyberDyne Systems reported growth in product segment 1. CyberDyne Systems reported growth in product segment 2. CyberDyne Systems reported growth in product segment 5. CyberDyne Systems reported growth in product segment 8. CyberDyne Systems reported growth in product segment 2.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00081",
+      "entity": "Wayne Enterprises",
+      "content": "Total Net Revenue for the fiscal year was $1434 million.\nCost of Goods Sold (COGS) stood at $554 million, resulting in a Gross Profit of $880 million.\nThe company holds long-term debt obligations of $179 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Wayne Enterprises reported growth in product segment 7. Wayne Enterprises reported growth in product segment 4. Wayne Enterprises reported growth in product segment 3. Wayne Enterprises reported growth in product segment 8. Wayne Enterprises reported growth in product segment 2.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00082",
+      "entity": "Techno-Core Inc.",
+      "content": "Total Net Revenue for the fiscal year was $844 million.\nCost of Goods Sold (COGS) stood at $769 million, resulting in a Gross Profit of $75 million.\nThe company holds long-term debt obligations of $551 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Techno-Core Inc. reported growth in product segment 6. Techno-Core Inc. reported growth in product segment 1. Techno-Core Inc. reported growth in product segment 4. Techno-Core Inc. reported growth in product segment 3. Techno-Core Inc. reported growth in product segment 6.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00083",
+      "entity": "Acme Corp",
+      "content": "Total Net Revenue for the fiscal year was $607 million.\nCost of Goods Sold (COGS) stood at $355 million, resulting in a Gross Profit of $252 million.\nThe company holds long-term debt obligations of $865 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Acme Corp reported growth in product segment 2. Acme Corp reported growth in product segment 5. Acme Corp reported growth in product segment 2. Acme Corp reported growth in product segment 7. Acme Corp reported growth in product segment 9.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00084",
+      "entity": "Tyrell Corp",
+      "content": "Total Net Revenue for the fiscal year was $1369 million.\nCost of Goods Sold (COGS) stood at $201 million, resulting in a Gross Profit of $1168 million.\nThe company holds long-term debt obligations of $7 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Tyrell Corp reported growth in product segment 1. Tyrell Corp reported growth in product segment 4. Tyrell Corp reported growth in product segment 8. Tyrell Corp reported growth in product segment 8. Tyrell Corp reported growth in product segment 10.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00085",
+      "entity": "Acme Corp",
+      "content": "Total Net Revenue for the fiscal year was $1850 million.\nCost of Goods Sold (COGS) stood at $1651 million, resulting in a Gross Profit of $199 million.\nThe company holds long-term debt obligations of $58 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Acme Corp reported growth in product segment 9. Acme Corp reported growth in product segment 1. Acme Corp reported growth in product segment 7. Acme Corp reported growth in product segment 7. Acme Corp reported growth in product segment 8.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00086",
+      "entity": "Wayne Enterprises",
+      "content": "Total Net Revenue for the fiscal year was $1759 million.\nCost of Goods Sold (COGS) stood at $520 million, resulting in a Gross Profit of $1239 million.\nThe company holds long-term debt obligations of $626 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Wayne Enterprises reported growth in product segment 6. Wayne Enterprises reported growth in product segment 3. Wayne Enterprises reported growth in product segment 6. Wayne Enterprises reported growth in product segment 1. Wayne Enterprises reported growth in product segment 1.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00087",
+      "entity": "CyberDyne Systems",
+      "content": "Total Net Revenue for the fiscal year was $1385 million.\nCost of Goods Sold (COGS) stood at $1131 million, resulting in a Gross Profit of $254 million.\nThe company holds long-term debt obligations of $408 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. CyberDyne Systems reported growth in product segment 5. CyberDyne Systems reported growth in product segment 10. CyberDyne Systems reported growth in product segment 6. CyberDyne Systems reported growth in product segment 5. CyberDyne Systems reported growth in product segment 5.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00088",
+      "entity": "Acme Corp",
+      "content": "Total Net Revenue for the fiscal year was $1290 million.\nCost of Goods Sold (COGS) stood at $774 million, resulting in a Gross Profit of $516 million.\nThe company holds long-term debt obligations of $68 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Acme Corp reported growth in product segment 8. Acme Corp reported growth in product segment 3. Acme Corp reported growth in product segment 6. Acme Corp reported growth in product segment 6. Acme Corp reported growth in product segment 7.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00089",
+      "entity": "Wayne Enterprises",
+      "content": "Total Net Revenue for the fiscal year was $1376 million.\nCost of Goods Sold (COGS) stood at $308 million, resulting in a Gross Profit of $1068 million.\nThe company holds long-term debt obligations of $276 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Wayne Enterprises reported growth in product segment 5. Wayne Enterprises reported growth in product segment 4. Wayne Enterprises reported growth in product segment 9. Wayne Enterprises reported growth in product segment 4. Wayne Enterprises reported growth in product segment 3.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00090",
+      "entity": "CyberDyne Systems",
+      "content": "Total Net Revenue for the fiscal year was $1259 million.\nCost of Goods Sold (COGS) stood at $800 million, resulting in a Gross Profit of $459 million.\nThe company holds long-term debt obligations of $34 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. CyberDyne Systems reported growth in product segment 1. CyberDyne Systems reported growth in product segment 9. CyberDyne Systems reported growth in product segment 5. CyberDyne Systems reported growth in product segment 6. CyberDyne Systems reported growth in product segment 6.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00091",
+      "entity": "Acme Corp",
+      "content": "Total Net Revenue for the fiscal year was $1701 million.\nCost of Goods Sold (COGS) stood at $166 million, resulting in a Gross Profit of $1535 million.\nThe company holds long-term debt obligations of $601 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Acme Corp reported growth in product segment 10. Acme Corp reported growth in product segment 6. Acme Corp reported growth in product segment 1. Acme Corp reported growth in product segment 3. Acme Corp reported growth in product segment 10.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00092",
+      "entity": "Wayne Enterprises",
+      "content": "Total Net Revenue for the fiscal year was $283 million.\nCost of Goods Sold (COGS) stood at $253 million, resulting in a Gross Profit of $30 million.\nThe company holds long-term debt obligations of $170 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Wayne Enterprises reported growth in product segment 7. Wayne Enterprises reported growth in product segment 7. Wayne Enterprises reported growth in product segment 3. Wayne Enterprises reported growth in product segment 10. Wayne Enterprises reported growth in product segment 8.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00093",
+      "entity": "Tyrell Corp",
+      "content": "Total Net Revenue for the fiscal year was $1451 million.\nCost of Goods Sold (COGS) stood at $724 million, resulting in a Gross Profit of $727 million.\nThe company holds long-term debt obligations of $700 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Tyrell Corp reported growth in product segment 2. Tyrell Corp reported growth in product segment 7. Tyrell Corp reported growth in product segment 9. Tyrell Corp reported growth in product segment 5. Tyrell Corp reported growth in product segment 2.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00094",
+      "entity": "Tyrell Corp",
+      "content": "Total Net Revenue for the fiscal year was $412 million.\nCost of Goods Sold (COGS) stood at $326 million, resulting in a Gross Profit of $86 million.\nThe company holds long-term debt obligations of $934 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Tyrell Corp reported growth in product segment 9. Tyrell Corp reported growth in product segment 9. Tyrell Corp reported growth in product segment 10. Tyrell Corp reported growth in product segment 10. Tyrell Corp reported growth in product segment 10.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00095",
+      "entity": "Tyrell Corp",
+      "content": "Total Net Revenue for the fiscal year was $905 million.\nCost of Goods Sold (COGS) stood at $702 million, resulting in a Gross Profit of $203 million.\nThe company holds long-term debt obligations of $440 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Tyrell Corp reported growth in product segment 10. Tyrell Corp reported growth in product segment 7. Tyrell Corp reported growth in product segment 7. Tyrell Corp reported growth in product segment 10. Tyrell Corp reported growth in product segment 3.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00096",
+      "entity": "Acme Corp",
+      "content": "Total Net Revenue for the fiscal year was $1203 million.\nCost of Goods Sold (COGS) stood at $321 million, resulting in a Gross Profit of $882 million.\nThe company holds long-term debt obligations of $889 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Acme Corp reported growth in product segment 7. Acme Corp reported growth in product segment 9. Acme Corp reported growth in product segment 8. Acme Corp reported growth in product segment 5. Acme Corp reported growth in product segment 5.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00097",
+      "entity": "CyberDyne Systems",
+      "content": "Total Net Revenue for the fiscal year was $1228 million.\nCost of Goods Sold (COGS) stood at $409 million, resulting in a Gross Profit of $819 million.\nThe company holds long-term debt obligations of $393 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. CyberDyne Systems reported growth in product segment 10. CyberDyne Systems reported growth in product segment 5. CyberDyne Systems reported growth in product segment 8. CyberDyne Systems reported growth in product segment 6. CyberDyne Systems reported growth in product segment 6.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    },
+    {
+      "id": "doc_00098",
+      "entity": "Acme Corp",
+      "content": "Total Net Revenue for the fiscal year was $164 million.\nCost of Goods Sold (COGS) stood at $78 million, resulting in a Gross Profit of $86 million.\nThe company holds long-term debt obligations of $115 million due in 2027.\nCash reserves have decreased by 15% due to heavy R&D investment in AI agents.\nRisk Factors: supply chain volatility, regulatory scrutiny, and currency exposure. Acme Corp reported growth in product segment 6. Acme Corp reported growth in product segment 1. Acme Corp reported growth in product segment 5. Acme Corp reported growth in product segment 2. Acme Corp reported growth in product segment 5.",
+      "tokens": 103,
+      "tags": [
+        "synthetic",
+        "financial"
+      ]
+    }
+  ]
+}

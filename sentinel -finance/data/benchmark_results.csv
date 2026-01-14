@@ -1,0 +1,4 @@
+Model,Query,Latency (s),Tokens,Trace_Depth
+Sentinel (Multi-Agent),What is the current ratio of Apple?,0.0,282,1
+Sentinel (Multi-Agent),Analyze the liquidity risk based on cash flow.,0.0,294,1
+Sentinel (Multi-Agent),Did revenue grow YoY in 2024?,0.0,385,1
