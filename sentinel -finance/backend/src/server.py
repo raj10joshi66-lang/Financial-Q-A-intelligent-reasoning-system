@@ -16,7 +16,14 @@ except Exception:
     class SystemMessage(HumanMessage):
         pass
 import time
-from .config import OPENAI_API_KEY
+# Import config via relative import when used as package; otherwise fall back to env vars for tests
+try:
+    from .config import OPENAI_API_KEY
+except Exception:
+    from dotenv import load_dotenv
+    import os
+    load_dotenv()
+    OPENAI_API_KEY = os.getenv('OPENAI_API_KEY')
 
 app = FastAPI(title="Sentinel Backend API")
 monolith_llm = None
