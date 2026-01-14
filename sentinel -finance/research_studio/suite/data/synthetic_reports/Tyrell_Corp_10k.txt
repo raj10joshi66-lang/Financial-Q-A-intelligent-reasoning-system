@@ -1,0 +1,16 @@
+
+FORM 10-K: Tyrell Corp (Fiscal Year 2025)
+
+ITEM 7. MANAGEMENT'S ANALYSIS
+
+Financial Performance:
+Total Net Revenue for the fiscal year was $117 million.
+Cost of Goods Sold (COGS) stood at $64 million, resulting in a Gross Profit of $53 million.
+
+Liquidity & Capital Resources:
+The company holds long-term debt obligations of $84 million due in 2027.
+Cash reserves have decreased by 15% due to heavy R&D investment in AI agents.
+
+Risk Factors:
+1. Supply chain volatility in the semiconductor sector.
+2. Increasing regulatory scrutiny on data privacy (Sentinel Act 2026).

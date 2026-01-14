@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+qdrant-client
+langchain-community
+langchain-huggingface
+langchain-text-splitters
+pypdf
+sentence-transformers
+accelerate
+python-dotenv

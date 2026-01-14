@@ -1,0 +1,7 @@
+global:
+  scrape_interval: 2s # Scrape every 2 seconds for "Live" feel
+
+scrape_configs:
+  - job_name: 'sentinel_monitor'
+    static_configs:
+      - targets: ['sentinel_app:8000'] # Connects to the Python App
