@@ -3,24 +3,25 @@ import os
 import sys
 from fastapi.testclient import TestClient
 
-# Dynamically load the server module from file because path contains a space
-server_path = os.path.join(os.path.dirname(__file__), '..', 'src', 'server.py')
-spec = importlib.util.spec_from_file_location('backend_server', os.path.abspath(server_path))
+# Dynamically load the backend main module
+server_path = os.path.join(os.path.dirname(__file__), '..', 'src', 'main.py')
+spec = importlib.util.spec_from_file_location('backend_main', os.path.abspath(server_path))
 module = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(module)
 app = getattr(module, 'app')
 
 client = TestClient(app)
 
-def test_download_knowledge():
-    res = client.get('/research/download_knowledge')
+def test_status():
+    res = client.get('/')
     assert res.status_code == 200
     data = res.json()
-    assert 'url' in data
+    assert data.get('status') == 'Sentinel Offline Bridge Running'
 
-def test_monolith_baseline_mock():
-    res = client.post('/research/monolith_baseline', json={'query': 'What is the liquidity ratio?'})
+
+def test_sync_knowledge_exists():
+    res = client.get('/sync/knowledge_pack_v1.json')
     assert res.status_code == 200
     data = res.json()
-    assert 'answer' in data
-    assert 'latency_ms' in data
+    assert isinstance(data, list) and len(data) >= 1
+

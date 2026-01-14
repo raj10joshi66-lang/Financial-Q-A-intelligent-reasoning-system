@@ -1,10 +1,10 @@
 fastapi
 uvicorn
 qdrant-client
-langchain
 langchain-community
-langchain-openai
-langchain-qdrant
-sentence-transformers
+langchain-huggingface
+langchain-text-splitters
 pypdf
+sentence-transformers
+accelerate
 python-dotenv
